@@ -19,6 +19,18 @@ Tags:
 
 == Changelog ==
 
+= 4.3.4 =
+
+Release Date: 2026-11-30
+
+- Improve PHP 8.5 and 8.6 compatibility
+- Security:
+  - Render: Improve escaping of JSON values
+  - Ajax: Pagination - Sanitize page attribute (CVE-2026-120476)
+  - Form: Create - Improve sanitization for array values (CVE-2026-118234)
+- Development:
+  - Tests: Run existing tests on PHP 8.6 as well
+
 = 4.3.3 =
 
 Release Date: 2026-10-07
