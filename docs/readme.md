@@ -33,7 +33,7 @@ Modules are common features shared by plugins.
 - [Framework](https://github.com/tangibleinc/framework) - Commonly used features like logging, date formatting
 - [Template System](https://github.com/tangibleinc/template-system) - Template parser, renderer, language definition (dynamic tags), frontend modules (JS & CSS), admin features
 - [Template System Pro](https://github.com/tangibleinc/template-system-pro)
-- [Updater](https://github.com/tangibleinc/updater) - Provide plugin updates from self-hosted [update server](https://github.com/tangibleinc/update-server)
+- [Updater](https://github.com/tangibleinc/updater) - Provide plugin updates from [tangible.one](https://tangible.one)
 
 ## Third-party plugins
 
